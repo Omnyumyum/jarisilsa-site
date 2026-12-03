@@ -11,7 +11,7 @@
   /* 앱과 같은 색: 먹색 머리판과 글자, 안개색 바탕 위 둥근 흰 판, 초록은 지금 영업 중·이 자리 값에만, 형광펜은 제목의 '주인만 N번' 한 곳에만 */
   :root { color-scheme: only light;
     --fog: #EEF1F4; --surface: #FFFFFF; --ink: #22262E; --ink2: #454B57; --ink3: #5B6270;
-    --line: #E3E7EC; --green: #2F7D6B; --hl: #FFD84D; --gray: #C9CED6; --gray2: #A9AFB9; --onink: #C5CAD3;
+    --line: #E3E7EC; --green: #2F7D6B; --hl: #FFD84D; --gray: #C9CED6; --gray2: #A9AFB9; --onink: #C4E0D8; --brand: #1F6B5A;
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--fog); color: var(--ink);
@@ -22,7 +22,7 @@
   .wrap { max-width: 720px; margin: 0 auto; padding: 0 16px; }
 
   /* 먹색 머리판: 주소 줄 → 작은 줄 → 제목 */
-  header.ink { background: var(--ink); color: #fff; border-radius: 0 0 28px 28px; padding-bottom: 26px; }
+  header.ink { background: var(--brand); color: #fff; border-radius: 0 0 28px 28px; padding-bottom: 26px; }
   .topline { display: flex; justify-content: space-between; align-items: center; height: 56px; }
   .wordmark { font-weight: 700; font-size: 17px; color: #fff; text-decoration: none; }
   .meta { font-size: 13px; color: var(--onink); }
